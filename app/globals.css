@@ -1,0 +1,120 @@
+:root {
+  color-scheme: light;
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+main {
+  width: min(680px, calc(100vw - 32px));
+  margin: 0 auto;
+  padding: 32px;
+  background: rgba(15, 23, 42, 0.85);
+  border-radius: 24px;
+  box-shadow: 0 24px 72px rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(18px);
+}
+
+h1 {
+  font-size: clamp(2.6rem, 4vw, 3.2rem);
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.storyline {
+  list-style: none;
+  display: grid;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.storyline li {
+  padding: 18px 20px;
+  border-radius: 18px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: rgba(15, 23, 42, 0.65);
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.storyline li.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.story-time {
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #38bdf8;
+  min-width: 90px;
+}
+
+.story-text {
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: #e2e8f0;
+}
+
+footer {
+  margin-top: 26px;
+  font-size: 0.85rem;
+  color: #94a3b8;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer span {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.character-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(148, 163, 184, 0.1);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  font-size: 1.5rem;
+}
+
+@media (max-width: 540px) {
+  main {
+    padding: 26px;
+  }
+
+  h1 {
+    font-size: 2.1rem;
+  }
+
+  .story-time {
+    min-width: 70px;
+  }
+}
